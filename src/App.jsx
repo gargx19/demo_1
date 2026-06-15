@@ -3,9 +3,15 @@ import heroImage from "./assets/demo-1-hero.jpg";
 import interiorImage from "./assets/demo-1-interior.jpg";
 import dessertImage from "./assets/demo-1-desserts.jpg";
 import drinksImage from "./assets/demo-1-drinks.jpg";
+import threeDTableImage from "./assets/demo-1-3d-table.jpg";
+import threeDDishImage from "./assets/demo-1-3d-dish.jpg";
+import threeDDessertImage from "./assets/demo-1-3d-dessert.jpg";
 
 const whatsappUrl =
   "https://wa.me/919876543210?text=Hi%20Demo%201%2C%20I%20want%20to%20book%20a%20table";
+const creatorWhatsappUrl =
+  "https://wa.me/919115116400?text=Hi%20Krish%2C%20I%20liked%20the%20Demo%201%20website%20and%20want%20to%20talk%20about%20a%20website.";
+const instagramProfileUrl = "https://www.instagram.com/gargx_19/";
 
 const navLinks = [
   { label: "Home", id: "home" },
@@ -324,16 +330,13 @@ const testimonials = [
 ];
 
 const galleryItems = [
+  { title: "Private Tasting Render", category: "Dimensional Preview", image: threeDTableImage },
   { title: "Signature Tasting Table", category: "Signature Dishes", image: heroImage },
+  { title: "Chef Plating Render", category: "Dimensional Menu", image: threeDDishImage },
   { title: "Private Dining Glow", category: "Luxury Interiors", image: interiorImage },
+  { title: "Dessert Coffee Render", category: "Cafe Ritual", image: threeDDessertImage },
   { title: "Chocolate Dessert Bar", category: "Desserts", image: dessertImage },
   { title: "Craft Coffee Ritual", category: "Beverages", image: drinksImage },
-  { title: "Celebration Lounge", category: "Private Events", image: interiorImage },
-  { title: "Cold Coffee Moment", category: "Cafe Moments", image: drinksImage },
-  { title: "Golden Dessert Plate", category: "Desserts", image: dessertImage },
-  { title: "Chef's Signature Spread", category: "Signature Dishes", image: heroImage },
-  { title: "Elegant Table Setup", category: "Luxury Interiors", image: interiorImage },
-  { title: "Evening Cafe Pairing", category: "Cafe Moments", image: drinksImage },
 ];
 
 const experienceCards = [
@@ -430,6 +433,112 @@ const luxurySignals = [
   },
 ];
 
+const marqueeItems = [
+  "Gold-Lit Ambience",
+  "Chef-Curated Plates",
+  "Private Reservations",
+  "Premium Coffee Rituals",
+  "Cinematic Gallery",
+  "Smooth Ordering Preview",
+  "Client-Ready Luxury UI",
+  "Mobile-First Polish",
+];
+
+const ritualSteps = [
+  {
+    label: "Arrival",
+    title: "A First Impression That Feels Reserved",
+    text: "The dark cinematic hero, gold micro-details, and floating cards make Demo 1 feel like a premium venue before the visitor scrolls.",
+  },
+  {
+    label: "Selection",
+    title: "A Digital Menu Built Like a Tasting Journey",
+    text: "Cards, ratings, categories, and the order preview make browsing feel tactile, beautiful, and business-ready.",
+  },
+  {
+    label: "Reservation",
+    title: "A Calm Booking Flow With High Trust",
+    text: "Form validation, opening hours, perks, and success states give customers a clear path from interest to table request.",
+  },
+];
+
+const dimensionalMoments = [
+  {
+    label: "Table Mood",
+    title: "Private Tasting Render",
+    text: "A cinematic dining composition with marble reflections, gold warmth, and premium table staging.",
+    image: threeDTableImage,
+  },
+  {
+    label: "Chef Detail",
+    title: "Signature Plate Render",
+    text: "A detailed plating moment that makes the menu feel more curated and high-value.",
+    image: threeDDishImage,
+  },
+  {
+    label: "Cafe Finish",
+    title: "Dessert Coffee Render",
+    text: "A glossy dessert and coffee scene built for indulgent cafe storytelling.",
+    image: threeDDessertImage,
+  },
+];
+
+const menuImageVariants = [
+  { image: threeDDishImage, position: "50% 48%" },
+  { image: heroImage, position: "42% 54%" },
+  { image: interiorImage, position: "60% 50%" },
+  { image: threeDTableImage, position: "48% 42%" },
+  { image: dessertImage, position: "50% 56%" },
+  { image: drinksImage, position: "54% 48%" },
+  { image: threeDDessertImage, position: "46% 46%" },
+  { image: heroImage, position: "62% 46%" },
+  { image: threeDTableImage, position: "58% 52%" },
+  { image: threeDDishImage, position: "44% 50%" },
+  { image: drinksImage, position: "42% 45%" },
+  { image: threeDDessertImage, position: "56% 45%" },
+  { image: dessertImage, position: "43% 48%" },
+  { image: interiorImage, position: "52% 52%" },
+  { image: drinksImage, position: "65% 48%" },
+  { image: threeDDessertImage, position: "42% 54%" },
+  { image: dessertImage, position: "64% 48%" },
+  { image: heroImage, position: "52% 44%" },
+  { image: threeDTableImage, position: "44% 48%" },
+  { image: interiorImage, position: "43% 58%" },
+  { image: threeDDishImage, position: "58% 44%" },
+  { image: drinksImage, position: "49% 58%" },
+  { image: dessertImage, position: "56% 44%" },
+];
+
+const templateServices = [
+  "Business Websites",
+  "Portfolio Websites",
+  "Coaching & Education",
+  "E-Commerce Websites",
+  "Restaurant Websites",
+  "Booking Websites",
+  "Custom Web Applications",
+];
+
+const templatePackages = [
+  {
+    title: "Starter",
+    price: "₹9,999",
+    features: ["Up to 5 pages", "Mobile responsive", "Contact form", "Basic SEO"],
+  },
+  {
+    title: "Business",
+    price: "₹14,999",
+    features: ["Up to 10 pages", "Modern UI/UX", "Basic admin panel", "Priority support"],
+  },
+  {
+    title: "Custom",
+    price: "Quote Based",
+    features: ["E-commerce flows", "Dashboards", "API integrations", "Scalable solutions"],
+  },
+];
+
+const templateProcess = ["Discuss", "Design", "Develop", "Test", "Deliver"];
+
 const faqs = [
   {
     question: "Is Demo 1 a real restaurant?",
@@ -516,11 +625,8 @@ function todayInputValue() {
   return `${year}-${month}-${day}`;
 }
 
-function getMenuImage(category) {
-  if (category === "Beverages") return drinksImage;
-  if (category === "Desserts") return dessertImage;
-  if (category === "Combos") return interiorImage;
-  return heroImage;
+function getMenuImage(item) {
+  return menuImageVariants[(item.id - 1) % menuImageVariants.length];
 }
 
 export default function App() {
@@ -540,6 +646,8 @@ export default function App() {
   const [contact, setContact] = useState(contactInitial);
   const [contactErrors, setContactErrors] = useState({});
   const [contactSuccess, setContactSuccess] = useState(false);
+  const [demoPopupOpen, setDemoPopupOpen] = useState(true);
+  const [demoPopupSlide, setDemoPopupSlide] = useState(0);
 
   useEffect(() => {
     const onScroll = () => {
@@ -572,7 +680,7 @@ export default function App() {
           if (entry.isIntersecting) entry.target.classList.add("is-visible");
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.04, rootMargin: "0px 0px -6% 0px" }
     );
 
     elements.forEach((element) => observer.observe(element));
@@ -599,16 +707,6 @@ export default function App() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
-  useEffect(() => {
-    const onPointerMove = (event) => {
-      document.documentElement.style.setProperty("--cursor-x", `${event.clientX}px`);
-      document.documentElement.style.setProperty("--cursor-y", `${event.clientY}px`);
-    };
-
-    window.addEventListener("pointermove", onPointerMove, { passive: true });
-    return () => window.removeEventListener("pointermove", onPointerMove);
-  }, []);
-
   const filteredMenu = useMemo(() => {
     const term = query.trim().toLowerCase();
     return menuItems.filter((item) => {
@@ -630,7 +728,12 @@ export default function App() {
   const cartCount = useMemo(() => cart.reduce((total, item) => total + item.quantity, 0), [cart]);
 
   const scrollToSection = (id) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    const section = document.getElementById(id);
+    if (!section) return;
+    const target = id === "menu" ? section.querySelector(".menu-tools") ?? section : section;
+    const headerHeight = document.querySelector(".site-header")?.getBoundingClientRect().height ?? 78;
+    const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+    window.scrollTo({ top: Math.max(top, 0), behavior: "smooth" });
     setNavOpen(false);
   };
 
@@ -742,8 +845,6 @@ export default function App() {
 
   return (
     <>
-      <LuxuryIntro />
-      <div className="cursor-glow" aria-hidden="true" />
       <div className="ambient-mesh" aria-hidden="true" />
       <div className="noise-layer" aria-hidden="true" />
       <div className="scroll-progress" aria-hidden="true" />
@@ -760,7 +861,10 @@ export default function App() {
       <main>
         <Hero scrollToSection={scrollToSection} />
         <LuxurySignals />
+        <LuxuryMarquee />
         <Experience />
+        <DimensionalShowcase />
+        <RitualShowcase />
         <MenuSection
           activeCategory={activeCategory}
           setActiveCategory={setActiveCategory}
@@ -805,19 +909,215 @@ export default function App() {
       <FloatingActions scrollToSection={scrollToSection} cartCount={cartCount} />
       <ScrollTopButton visible={scrolled} />
       <Toast message={toast} />
+      {demoPopupOpen && (
+        <DemoPurposePopup
+          slide={demoPopupSlide}
+          setSlide={setDemoPopupSlide}
+          onClose={() => setDemoPopupOpen(false)}
+        />
+      )}
       {lightbox && <Lightbox item={lightbox} onClose={() => setLightbox(null)} />}
     </>
   );
 }
 
-function LuxuryIntro() {
+function DemoPurposePopup({ slide, setSlide, onClose }) {
+  const isFirst = slide === 0;
+  const isLast = slide === 2;
+  const goBack = () => setSlide((current) => Math.max(current - 1, 0));
+  const goForward = () => setSlide((current) => Math.min(current + 1, 2));
+
   return (
-    <div className="luxury-intro" aria-hidden="true">
-      <div>
-        <span>Demo 1</span>
-        <strong>Luxury dining interface loading</strong>
+    <div className="entry-modal" role="dialog" aria-modal="true" aria-labelledby="entry-modal-title">
+      <div className="entry-modal-backdrop" aria-hidden="true" />
+      <div className={`entry-modal-shell slide-${slide + 1}`}>
+        <div className="entry-modal-shine" aria-hidden="true" />
+        <div className="entry-modal-progress" aria-label={`Slide ${slide + 1} of 3`}>
+          {[0, 1, 2].map((step) => (
+            <span className={slide === step ? "is-active" : ""} key={step} />
+          ))}
+        </div>
+
+        <div className="entry-slide-window">
+          <div className="entry-slide-track" style={{ transform: `translateX(-${slide * 100}%)` }}>
+            <section className="entry-slide entry-slide-demo" aria-hidden={!isFirst}>
+              <div className="entry-3d-badge" aria-hidden="true">D1</div>
+              <p className="section-kicker">Important Note</p>
+              <h2 id="entry-modal-title">This website is just for demo purpose.</h2>
+              <p>
+                The restaurant, menu, bookings, prices, and contact details shown inside Demo 1 are
+                presentation content made to show the design and user experience.
+              </p>
+              <div className="entry-mini-grid">
+                <span>Frontend Preview</span>
+                <span>No real orders</span>
+                <span>Client-ready UI</span>
+              </div>
+            </section>
+
+            <section className="entry-slide entry-slide-contact" aria-hidden={slide !== 1}>
+              <p className="section-kicker">Like The Website?</p>
+              <h2>Let us build something beautiful for you.</h2>
+              <p>
+                If you liked this website, contact us on WhatsApp or visit the Instagram profile.
+              </p>
+              <div className="entry-contact-actions">
+                <a
+                  className="entry-whatsapp"
+                  href={creatorWhatsappUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  tabIndex={slide === 1 ? 0 : -1}
+                >
+                  <span className="brand-icon" aria-hidden="true">
+                    <WhatsAppLogo />
+                  </span>
+                  WhatsApp
+                </a>
+                <a
+                  className="entry-instagram"
+                  href={instagramProfileUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  tabIndex={slide === 1 ? 0 : -1}
+                >
+                  <span className="brand-icon" aria-hidden="true">
+                    <InstagramLogo />
+                  </span>
+                  Instagram
+                </a>
+              </div>
+            </section>
+
+            <section className="entry-slide entry-slide-template" aria-hidden={!isLast}>
+              <div className="entry-template-copy">
+                <p className="section-kicker">Krish Garg</p>
+                <h2>Professional website development services.</h2>
+                <p>
+                  Modern, fast, responsive websites that help businesses grow online with a polished
+                  brand presence.
+                </p>
+                <div className="template-price-card">
+                  <span>Affordable pricing</span>
+                  <strong>Starting from ₹10,000*</strong>
+                  <small>Final price depends on pages, features, and design complexity.</small>
+                </div>
+              </div>
+              <div className="template-stage" aria-label="Krish Garg website development service preview">
+                <div className="template-showcase">
+                  <div className="template-showcase-head">
+                    <div className="template-code-mark" aria-hidden="true">&lt;/&gt;</div>
+                    <div>
+                      <span>Building websites. Solving problems.</span>
+                      <strong>Krish Garg</strong>
+                      <small>Web Developer</small>
+                    </div>
+                    <div className="template-starting">
+                      <span>Starting From</span>
+                      <strong>₹10,000*</strong>
+                    </div>
+                  </div>
+
+                  <div className="template-feature-strip">
+                    <span>Fast Performance</span>
+                    <span>Mobile Responsive</span>
+                    <span>Secure & Reliable</span>
+                    <span>Modern UI/UX</span>
+                  </div>
+
+                  <div className="template-promise-card">
+                    <div>
+                      <span>Clean Code</span>
+                      <strong>Elevating ideas through polished design and reliable development.</strong>
+                    </div>
+                    <p>
+                      Business websites, portfolios, booking flows, dashboards, restaurant websites,
+                      and custom web applications.
+                    </p>
+                  </div>
+
+                  <div className="template-services">
+                    <span>What I Can Build</span>
+                    <div>
+                      {templateServices.map((service) => (
+                        <small key={service}>{service}</small>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="template-packages">
+                    {templatePackages.map((pack) => (
+                      <article key={pack.title}>
+                        <span>{pack.title}</span>
+                        <strong>{pack.price}</strong>
+                        <ul>
+                          {pack.features.map((feature) => (
+                            <li key={feature}>{feature}</li>
+                          ))}
+                        </ul>
+                      </article>
+                    ))}
+                  </div>
+
+                  <div className="template-process">
+                    {templateProcess.map((step, index) => (
+                      <span key={step}>
+                        <small>{String(index + 1).padStart(2, "0")}</small>
+                        {step}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="template-contact-card">
+                    <span>Get a free quote</span>
+                    <strong>+91 9115116400</strong>
+                    <small>Share your requirements and get a custom website quote.</small>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div className="entry-controls" aria-label="Demo popup slide controls">
+          {!isFirst && (
+            <button className="entry-nav-button" type="button" onClick={goBack} aria-label="Previous slide">
+              &lt;
+            </button>
+          )}
+          {!isLast && (
+            <button className="entry-nav-button is-next" type="button" onClick={goForward} aria-label="Next slide">
+              &gt;
+            </button>
+          )}
+          {isLast && (
+            <button className="entry-nav-button is-close" type="button" onClick={onClose} aria-label="Close popup">
+              X
+            </button>
+          )}
+        </div>
       </div>
     </div>
+  );
+}
+
+function WhatsAppLogo() {
+  return (
+    <svg viewBox="0 0 32 32" role="img" aria-label="WhatsApp logo">
+      <path
+        fill="currentColor"
+        d="M16.04 4.4c-6.34 0-11.48 5.04-11.48 11.26 0 2.12.6 4.18 1.73 5.96L4.5 28l6.58-1.72a11.7 11.7 0 0 0 4.96 1.1c6.34 0 11.48-5.04 11.48-11.26S22.38 4.4 16.04 4.4Zm0 20.96c-1.62 0-3.2-.42-4.58-1.2l-.33-.2-3.9 1.02 1.04-3.72-.22-.36a9.37 9.37 0 0 1-1.46-5.24c0-5.1 4.24-9.24 9.45-9.24 5.22 0 9.46 4.14 9.46 9.24 0 5.1-4.24 9.7-9.46 9.7Zm5.18-6.92c-.28-.14-1.66-.8-1.92-.9-.26-.1-.45-.14-.64.14-.19.28-.73.9-.9 1.08-.16.18-.33.2-.61.07-.28-.14-1.18-.43-2.25-1.36-.83-.73-1.39-1.63-1.55-1.9-.16-.28-.02-.43.12-.57.13-.12.28-.32.42-.48.14-.16.19-.28.28-.46.1-.18.05-.34-.02-.48-.07-.14-.64-1.5-.88-2.05-.23-.54-.47-.46-.64-.47h-.55c-.19 0-.5.07-.76.34-.26.28-1 1-1 2.44s1.02 2.84 1.16 3.03c.14.18 2.02 3.02 4.9 4.23.68.3 1.22.47 1.64.6.69.21 1.31.18 1.8.11.55-.08 1.66-.66 1.9-1.3.23-.63.23-1.18.16-1.3-.07-.12-.26-.19-.54-.33Z"
+      />
+    </svg>
+  );
+}
+
+function InstagramLogo() {
+  return (
+    <svg viewBox="0 0 32 32" role="img" aria-label="Instagram logo">
+      <rect x="6" y="6" width="20" height="20" rx="6" fill="none" stroke="currentColor" strokeWidth="2.4" />
+      <circle cx="16" cy="16" r="4.7" fill="none" stroke="currentColor" strokeWidth="2.4" />
+      <circle cx="21.7" cy="10.5" r="1.45" fill="currentColor" />
+    </svg>
   );
 }
 
@@ -831,6 +1131,18 @@ function LuxurySignals() {
             <h3>{signal.title}</h3>
             <p>{signal.text}</p>
           </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function LuxuryMarquee() {
+  return (
+    <section className="luxury-marquee" aria-label="Demo 1 luxury experience details">
+      <div className="marquee-track">
+        {[...marqueeItems, ...marqueeItems].map((item, index) => (
+          <span key={`${item}-${index}`}>{item}</span>
         ))}
       </div>
     </section>
@@ -923,30 +1235,115 @@ function Hero({ scrollToSection }) {
         </div>
 
         <div className="hero-visual" aria-label="Demo 1 featured visuals">
-          <div className="hero-image-card">
-            <img src={heroImage} alt="Signature dish presentation at Demo 1" />
+          <div className="hero-visual-stage">
+            <div className="hero-light-thread thread-one" aria-hidden="true" />
+            <div className="hero-light-thread thread-two" aria-hidden="true" />
+            <div className="hero-shimmer-field" aria-hidden="true" />
+            <div className="hero-image-card">
+              <img src={threeDTableImage} alt="Luxury table presentation at Demo 1" decoding="async" />
+            </div>
+            <div className="hero-orbit-photo hero-orbit-dish">
+              <img src={threeDDishImage} alt="Plated dish preview at Demo 1" loading="lazy" decoding="async" />
+            </div>
+            <div className="hero-orbit-photo hero-orbit-dessert">
+              <img src={threeDDessertImage} alt="Dessert and coffee preview at Demo 1" loading="lazy" decoding="async" />
+            </div>
           </div>
-          <div className="floating-card card-one">
-            <span>Chef's Special</span>
-            <strong>Truffle Cream Pasta</strong>
-          </div>
-          <div className="floating-card card-two">
-            <span>Live Reservation</span>
-            <strong>Table requests ready</strong>
-          </div>
-          <div className="floating-card card-three">
-            <span>Premium Coffee</span>
-            <strong>Velvet Cappuccino</strong>
-          </div>
-          <div className="floating-card card-four">
-            <span>Open Today</span>
-            <strong>10 AM - 10 PM</strong>
+          <div className="hero-visual-highlights" aria-label="Demo 1 live highlights">
+            <div>
+              <span>Chef's Special</span>
+              <strong>Truffle Cream Pasta</strong>
+            </div>
+            <div>
+              <span>Reservation</span>
+              <strong>Table requests ready</strong>
+            </div>
+            <div>
+              <span>Coffee Bar</span>
+              <strong>Velvet Cappuccino</strong>
+            </div>
+            <div>
+              <span>Open Today</span>
+              <strong>10 AM - 10 PM</strong>
+            </div>
           </div>
         </div>
       </div>
       <button className="scroll-indicator" type="button" onClick={() => scrollToSection("about")}>
         <span>Scroll</span>
       </button>
+    </section>
+  );
+}
+
+function DimensionalShowcase() {
+  return (
+    <section className="section dimensional-section" aria-labelledby="dimensional-title">
+      <div className="container dimensional-layout">
+        <div className="dimensional-copy reveal">
+          <p className="section-kicker">Cinematic Visual Experience</p>
+          <h2 id="dimensional-title">A richer world of cinematic food previews.</h2>
+          <p>
+            Demo 1 now blends realistic restaurant photography with layered visual scenes, giving
+            the website more depth, motion, and premium drama from section to section.
+          </p>
+          <div className="dimensional-points">
+            <span>Layered depth</span>
+            <span>Gold reflections</span>
+            <span>Menu-ready renders</span>
+          </div>
+        </div>
+
+        <div className="dimensional-stage reveal" aria-label="Rendered restaurant visuals">
+          <div className="dimensional-rail" aria-hidden="true" />
+          {dimensionalMoments.map((moment, index) => (
+            <article className={`dimensional-frame frame-${index + 1}`} key={moment.title}>
+              <img src={moment.image} alt={`${moment.title} at Demo 1`} loading="lazy" />
+              <div>
+                <span>{moment.label}</span>
+                <strong>{moment.title}</strong>
+                <p>{moment.text}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function RitualShowcase() {
+  return (
+    <section className="section ritual-section" aria-labelledby="ritual-title">
+      <div className="container ritual-layout">
+        <div className="ritual-media reveal">
+          <img src={dessertImage} alt="Luxury dessert presentation at Demo 1" loading="lazy" />
+          <div className="ritual-media-card">
+            <span>Signature Mood</span>
+            <strong>Every interaction feels polished, warm, and quietly premium.</strong>
+          </div>
+        </div>
+        <div className="ritual-copy reveal">
+          <p className="section-kicker">Luxury Journey</p>
+          <h2 id="ritual-title">Designed like a complete dining ritual.</h2>
+          <p>
+            Demo 1 now frames the restaurant website as a beautiful end-to-end guest journey:
+            first impression, menu exploration, reservation confidence, and easy contact.
+          </p>
+          <div className="ritual-list">
+            {ritualSteps.map((step, index) => (
+              <article className="ritual-card" key={step.title}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div>
+                  <p>{step.label}</p>
+                  <h3>{step.title}</h3>
+                  <small>{step.text}</small>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
@@ -1058,7 +1455,7 @@ function MenuSection({
         </div>
 
         <div className="menu-layout">
-          <div className="menu-grid reveal" aria-live="polite">
+          <div className="menu-grid" aria-live="polite">
             {filteredMenu.length ? (
               filteredMenu.map((item) => <MenuCard key={item.id} item={item} addToCart={addToCart} />)
             ) : (
@@ -1085,10 +1482,18 @@ function MenuSection({
 }
 
 function MenuCard({ item, addToCart }) {
+  const menuImage = getMenuImage(item);
+
   return (
     <article className="menu-card">
       <div className="menu-card-image">
-        <img src={getMenuImage(item.category)} alt={`${item.name} at Demo 1`} loading="lazy" />
+        <img
+          src={menuImage.image}
+          alt={`${item.name} at Demo 1`}
+          loading="lazy"
+          decoding="async"
+          style={{ objectPosition: menuImage.position }}
+        />
         <span className={`food-type ${item.type === "Veg" ? "veg" : "non-veg"}`}>{item.type}</span>
         {item.popular && <span className="popular-badge">Popular</span>}
       </div>
@@ -1123,7 +1528,7 @@ function CartSummary({
   handleDemoCheckout,
 }) {
   return (
-    <aside className={`cart-summary reveal ${cartPulse ? "is-pulsing" : ""}`} aria-labelledby="cart-title">
+    <aside className={`cart-summary ${cartPulse ? "is-pulsing" : ""}`} aria-labelledby="cart-title">
       <div className="cart-header">
         <div>
           <p className="section-kicker">Demo Order</p>
@@ -1239,7 +1644,7 @@ function Gallery({ setLightbox }) {
               key={`${item.title}-${index}`}
               onClick={() => setLightbox(item)}
             >
-              <img src={item.image} alt={`${item.title} at Demo 1`} loading="lazy" />
+              <img src={item.image} alt={`${item.title} at Demo 1`} loading="lazy" decoding="async" />
               <span className="gallery-overlay">
                 <strong>{item.title}</strong>
                 <small>{item.category}</small>
@@ -1731,7 +2136,7 @@ function FloatingActions({ scrollToSection, cartCount }) {
   return (
     <>
       <a className="floating-whatsapp" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
-        WA
+        <WhatsAppLogo />
       </a>
       <div className="mobile-floating-actions" aria-label="Quick actions">
         <button type="button" onClick={() => scrollToSection("reservation")}>
@@ -1777,7 +2182,7 @@ function Lightbox({ item, onClose }) {
         <button className="lightbox-close" type="button" onClick={onClose} aria-label="Close gallery preview">
           ×
         </button>
-        <img src={item.image} alt={`${item.title} at Demo 1`} />
+        <img src={item.image} alt={`${item.title} at Demo 1`} decoding="async" />
         <div>
           <strong>{item.title}</strong>
           <span>{item.category}</span>
